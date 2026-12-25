@@ -25,13 +25,13 @@ A lightweight, minimal import & dependency radar sidebar for Neovim, built for *
 ```
 
 
-##Usage##:
+**Usage**:
 1> :AteRadar or <leader>r: Toggle the dependency sidebar
 
 2> Enter: Jump to the selected file in the code window
 
 3> q: Close both radar panels
 
-##License##
+**License**
 
 MIT
