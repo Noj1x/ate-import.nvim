@@ -22,6 +22,7 @@ A lightweight, minimal import & dependency radar sidebar for Neovim, built for *
     ignore_dirs = { ".git", "node_modules", "dist", "build", ".next" },
   },
 }
+```
 
 
 ##Usage##:
